@@ -1,0 +1,9 @@
+ultralytics>=8.3
+torch            # install the CUDA build for GPU: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+tensorflow>=2.16 # CNN from scratch (CPU is enough)
+opencv-python
+numpy
+pandas
+matplotlib
+scikit-learn
+jupyter

@@ -1,0 +1,28 @@
+# data (re-downloaded with the commands in the README)
+data/raw/
+data/crops/
+# generated, contains this machine's absolute path
+data/helmet_abs.yaml
+
+# training leftovers
+models/pretrained/
+models/*/weights/last.pt
+models/*/train_batch*.jpg
+# contains local absolute paths
+models/*/args.yaml
+runs/
+*.pt
+!models/*/weights/best.pt
+*.npy
+
+# logs and personal files
+results/*.txt
+# webcam test frames (contain a face)
+results/webcam/
+
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.vscode/
